@@ -1,0 +1,25 @@
+# Personal knowledge — not versioned
+00 +/
+01 Active/
+04 Archive/
+
+# Wiki content — taxonomy and index are versioned, notes are not
+02 Wiki/concepts/
+02 Wiki/entities/
+02 Wiki/how-tos/
+02 Wiki/references/
+02 Wiki/synthesis/
+02 Wiki/projects/
+02 Wiki/_drafts/
+
+# Obsidian app config
+.obsidian/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docs (local planning — not system config)
+docs/
+Welcome.md
+Untitled.canvas
